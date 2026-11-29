@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-11-28T09:50:22.169Z",
+  "updated_at": "2026-11-29T11:24:58.585Z",
   "latest": {
-    "version": "26.211",
+    "version": "26.212",
     "file": "bundle.bin",
-    "size": 1634520,
-    "sha256": "39c8a7ec5f2f285be06e5c3f0041a6a6eeab8b57b82c2899872330fbdee617bb",
-    "min_exe_version": "26.211",
+    "size": 1638042,
+    "sha256": "c8aa99e8dec058320b43a8f2b8a06c69be331b0dbb9a7c428d81e6ef5b9f2c70",
+    "min_exe_version": "26.212",
     "requires_exe_rebuild": true,
-    "note": "库存走势图新增逾期标记与反事实测算；随包更新腾讯文档 token"
+    "note": "库存走势图新增『逾期今天到货』琥珀虚线参考线(反事实情景:逾期数量并入起点库存重跑推演)+纵轴刻度双序列+hover双点对比"
   }
 }
