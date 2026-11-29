@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-11-29T11:24:58.585Z",
+  "updated_at": "2026-11-29T16:35:03.846Z",
   "latest": {
-    "version": "26.212",
+    "version": "26.213",
     "file": "bundle.bin",
-    "size": 1638042,
-    "sha256": "c8aa99e8dec058320b43a8f2b8a06c69be331b0dbb9a7c428d81e6ef5b9f2c70",
-    "min_exe_version": "26.212",
+    "size": 1638437,
+    "sha256": "a338867309dde523be5cb6787a0c416c52dc6f74786dfab46784100409bfec30",
+    "min_exe_version": "26.213",
     "requires_exe_rebuild": true,
-    "note": "库存走势图新增『逾期今天到货』琥珀虚线参考线(反事实情景:逾期数量并入起点库存重跑推演)+纵轴刻度双序列+hover双点对比"
+    "note": "修复库存走势图例逾期参考线色块被全局.dash容器类撑成66x50竖条纹(类名撞车)+首页商品榜图例同类隐患一并修+新增类名守卫测试"
   }
 }
