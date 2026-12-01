@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-11-29T16:35:03.846Z",
+  "updated_at": "2026-12-01T08:16:10.979Z",
   "latest": {
-    "version": "26.213",
+    "version": "26.214",
     "file": "bundle.bin",
-    "size": 1638437,
-    "sha256": "a338867309dde523be5cb6787a0c416c52dc6f74786dfab46784100409bfec30",
-    "min_exe_version": "26.213",
+    "size": 1645434,
+    "sha256": "9de5f39aadb0f48337143a815213fa6d7846b227585bf6619ce5f34f2d3d918e",
+    "min_exe_version": "26.214",
     "requires_exe_rebuild": true,
-    "note": "修复库存走势图例逾期参考线色块被全局.dash容器类撑成66x50竖条纹(类名撞车)+首页商品榜图例同类隐患一并修+新增类名守卫测试"
+    "note": "报价管理增加折扣始/折扣止两列（显示+修改）；PRI01 价格文件扩 5 列并全入口补齐折扣期；按商品SKU查全店不加"
   }
 }
