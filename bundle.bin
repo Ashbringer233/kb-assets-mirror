@@ -4,7 +4,7 @@
   "app_version": "26.215",
   "min_exe_version": "26.215",
   "requires_exe_rebuild": true,
-  "created_at": "2026-12-02T07:28:55.154Z",
+  "created_at": "2026-12-02T07:34:35.800Z",
   "note": "弹窗层叠按打开顺序发号（后开的在上）；设置/模板搬出发布包目录不再被覆盖",
   "files": [
     {
