@@ -1,12 +1,12 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-02T07:28:55.175Z",
+  "updated_at": "2026-12-02T07:34:35.820Z",
   "latest": {
     "version": "26.215",
     "file": "bundle.bin",
     "size": 1650215,
-    "sha256": "b8795d107a5da9d3855b02745ca2cfc3a48b09ecb248b0f0f6e2b1add87e0b91",
+    "sha256": "890e38c6158febab9acac09b7b590be6800f331fdef6c345a6e1817d3039c095",
     "min_exe_version": "26.215",
     "requires_exe_rebuild": true,
     "note": "弹窗层叠按打开顺序发号（后开的在上）；设置/模板搬出发布包目录不再被覆盖"
