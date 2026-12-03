@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-03T03:42:04.540Z",
+  "updated_at": "2026-12-03T06:36:48.337Z",
   "latest": {
-    "version": "26.216",
+    "version": "26.217",
     "file": "bundle.bin",
     "size": 1649385,
-    "sha256": "d8086c7a0f767515c7d68ae03754cd494a93ee13832b5815056023101e7ff9aa",
-    "min_exe_version": "26.216",
+    "sha256": "f2c24f77a76be0f03176d5a8284a3fd8b6beda5f12bd043af426c439bf199079",
+    "min_exe_version": "26.217",
     "requires_exe_rebuild": true,
-    "note": "v26.216 发布"
+    "note": "v26.217 发布"
   }
 }
