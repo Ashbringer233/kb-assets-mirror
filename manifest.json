@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-03T07:28:38.957Z",
+  "updated_at": "2026-12-04T16:54:02.448Z",
   "latest": {
-    "version": "26.218",
+    "version": "26.219",
     "file": "bundle.bin",
-    "size": 1657190,
-    "sha256": "a993102e6a0f249f8ca733ed7367e7b43a51d02453d69a2741e571ac7acf1e4e",
-    "min_exe_version": "26.218",
+    "size": 1657194,
+    "sha256": "bf70a74f6edba6d617c286f6c385b4077e6f537067eac3ad1f541da693d9cd01",
+    "min_exe_version": "26.219",
     "requires_exe_rebuild": true,
-    "note": "按件退款 + 留空时效三层判据 + 封头下单时间"
+    "note": "跟卖巡检默认间隔 15→5 分钟，回涨确认 2→3 轮"
   }
 }
