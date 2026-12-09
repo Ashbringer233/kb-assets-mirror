@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-04T16:54:02.448Z",
+  "updated_at": "2026-12-09T05:02:30.605Z",
   "latest": {
-    "version": "26.219",
+    "version": "26.220",
     "file": "bundle.bin",
-    "size": 1657194,
-    "sha256": "bf70a74f6edba6d617c286f6c385b4077e6f537067eac3ad1f541da693d9cd01",
-    "min_exe_version": "26.219",
+    "size": 1659807,
+    "sha256": "5f393f8ceed44e3ba4be872415467c835d3026c9111f6abf6115a86829616fa1",
+    "min_exe_version": "26.220",
     "requires_exe_rebuild": true,
-    "note": "跟卖巡检默认间隔 15→5 分钟，回涨确认 2→3 轮"
+    "note": "批量退款支持按比例（默认全额），退款登记金额列带币种（EUR 12.34）"
   }
 }
