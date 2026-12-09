@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-09T05:02:30.605Z",
+  "updated_at": "2026-12-09T15:59:07.205Z",
   "latest": {
-    "version": "26.220",
+    "version": "26.221",
     "file": "bundle.bin",
-    "size": 1659807,
-    "sha256": "5f393f8ceed44e3ba4be872415467c835d3026c9111f6abf6115a86829616fa1",
-    "min_exe_version": "26.220",
+    "size": 1663557,
+    "sha256": "75dc21c8db21c80847de0492ab5869698db5bfb8bc12bcc4a6bff389915177d4",
+    "min_exe_version": "26.221",
     "requires_exe_rebuild": true,
-    "note": "批量退款支持按比例（默认全额），退款登记金额列带币种（EUR 12.34）"
+    "note": "自动调价贴价护栏 + 退款运费只退一次、结果页金额含运费"
   }
 }
