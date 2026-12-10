@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-09T15:59:07.205Z",
+  "updated_at": "2026-12-10T10:02:06.271Z",
   "latest": {
-    "version": "26.221",
+    "version": "26.222",
     "file": "bundle.bin",
-    "size": 1663557,
-    "sha256": "75dc21c8db21c80847de0492ab5869698db5bfb8bc12bcc4a6bff389915177d4",
-    "min_exe_version": "26.221",
+    "size": 1675110,
+    "sha256": "3c0642371dba246cd433fb692d513f9e1f8149b3027425b311a40b380439fb5b",
+    "min_exe_version": "26.222",
     "requires_exe_rebuild": true,
-    "note": "自动调价贴价护栏 + 退款运费只退一次、结果页金额含运费"
+    "note": "站内信群发：新建站内信弹窗新增「多个订单（群发同一内容）」"
   }
 }
