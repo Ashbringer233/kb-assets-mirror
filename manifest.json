@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-10T10:02:06.271Z",
+  "updated_at": "2026-12-12T19:56:59.604Z",
   "latest": {
-    "version": "26.222",
+    "version": "26.223",
     "file": "bundle.bin",
-    "size": 1675110,
-    "sha256": "3c0642371dba246cd433fb692d513f9e1f8149b3027425b311a40b380439fb5b",
-    "min_exe_version": "26.222",
+    "size": 1675847,
+    "sha256": "1c7f4176eb89bba16c0cf39e63c8004eddeb8e4cac06d19f81f59587efc6f0b0",
+    "min_exe_version": "26.223",
     "requires_exe_rebuild": true,
-    "note": "站内信群发：新建站内信弹窗新增「多个订单（群发同一内容）」"
+    "note": "站内信群发去重：短单号与带 -A 的完整单号指向同一订单不再发两遍；短号命中多个分单要求填完整号"
   }
 }
