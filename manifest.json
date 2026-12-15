@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-15T10:22:21.691Z",
+  "updated_at": "2026-12-15T10:39:19.291Z",
   "latest": {
-    "version": "26.224",
+    "version": "26.225",
     "file": "bundle.bin",
     "size": 1676995,
-    "sha256": "c344699e7e6edb3b0115c02ad38e678c20c17085f18f129a0b3058a671894618",
-    "min_exe_version": "26.224",
+    "sha256": "96638f75d6c8883ee7b015b14dd0818f073c76de305fddbd48bc52c035ee1fc0",
+    "min_exe_version": "26.225",
     "requires_exe_rebuild": true,
-    "note": "按商品SKU查全店报价隐藏已移除API旧店空行（店铺4097）"
+    "note": "腾讯文档越界识别修复：递四方退件/库内异常同步恢复"
   }
 }
