@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-15T10:39:19.291Z",
+  "updated_at": "2026-12-20T05:36:52.377Z",
   "latest": {
-    "version": "26.225",
+    "version": "26.226",
     "file": "bundle.bin",
-    "size": 1676995,
-    "sha256": "96638f75d6c8883ee7b015b14dd0818f073c76de305fddbd48bc52c035ee1fc0",
-    "min_exe_version": "26.225",
+    "size": 1694324,
+    "sha256": "7352d6f926587e5233ed2f6021e647709a14931cf1f35a8667b07b86d6279e17",
+    "min_exe_version": "26.226",
     "requires_exe_rebuild": true,
-    "note": "腾讯文档越界识别修复：递四方退件/库内异常同步恢复"
+    "note": "退款比例与运费幂等、报价与库存链路加固"
   }
 }
