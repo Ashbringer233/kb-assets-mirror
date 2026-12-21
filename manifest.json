@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-20T05:36:52.377Z",
+  "updated_at": "2026-12-21T04:46:04.959Z",
   "latest": {
-    "version": "26.226",
+    "version": "26.227",
     "file": "bundle.bin",
-    "size": 1694324,
-    "sha256": "7352d6f926587e5233ed2f6021e647709a14931cf1f35a8667b07b86d6279e17",
-    "min_exe_version": "26.226",
+    "size": 1694492,
+    "sha256": "e7ab3dc527884f0ce4a40c224e04f9e1f34bd951cab501864979c7c208d72777",
+    "min_exe_version": "26.227",
     "requires_exe_rebuild": true,
-    "note": "退款比例与运费幂等、报价与库存链路加固"
+    "note": "修复腾讯文档400007限流：全局请求队列、350ms间隔、GET退避重试、写请求禁止自动重放，日报并发收紧为2×2"
   }
 }
