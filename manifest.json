@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-21T04:46:04.959Z",
+  "updated_at": "2026-12-21T15:44:24.260Z",
   "latest": {
-    "version": "26.227",
+    "version": "26.228",
     "file": "bundle.bin",
-    "size": 1694492,
-    "sha256": "e7ab3dc527884f0ce4a40c224e04f9e1f34bd951cab501864979c7c208d72777",
-    "min_exe_version": "26.227",
+    "size": 1737673,
+    "sha256": "d0a4d0cc99e3b5c2ec52cea065233ee3e3ba03c8e1f72deb62073e064ec64584",
+    "min_exe_version": "26.228",
     "requires_exe_rebuild": true,
-    "note": "修复腾讯文档400007限流：全局请求队列、350ms间隔、GET退避重试、写请求禁止自动重放，日报并发收紧为2×2"
+    "note": "界面整理与功能查找、运营日报趋势图精简、腾讯文档交互优先队列"
   }
 }
