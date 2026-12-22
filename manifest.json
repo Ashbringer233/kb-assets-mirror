@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-22T13:54:13.839Z",
+  "updated_at": "2026-12-22T16:13:11.696Z",
   "latest": {
-    "version": "26.231",
+    "version": "26.232",
     "file": "bundle.bin",
-    "size": 1736033,
-    "sha256": "32e2312857688a934cbda66df79d734f10c474872407ebe62e10010ed261b991",
-    "min_exe_version": "26.231",
+    "size": 1735790,
+    "sha256": "613385ab6e52d0a8c3a360685cf022db93b6cedd4481bc929b9c0dd158898f14",
+    "min_exe_version": "26.232",
     "requires_exe_rebuild": true,
-    "note": "工作台界面重构与发货核对"
+    "note": "恢复站内信操作按钮分色"
   }
 }
