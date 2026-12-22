@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-21T15:44:24.260Z",
+  "updated_at": "2026-12-22T04:16:28.852Z",
   "latest": {
-    "version": "26.228",
+    "version": "26.229",
     "file": "bundle.bin",
-    "size": 1737673,
-    "sha256": "d0a4d0cc99e3b5c2ec52cea065233ee3e3ba03c8e1f72deb62073e064ec64584",
-    "min_exe_version": "26.228",
+    "size": 1737717,
+    "sha256": "ee4cdc982f8060274f59357e3816de05c9f46192481574e40f5db96ec850ebbc",
+    "min_exe_version": "26.229",
     "requires_exe_rebuild": true,
-    "note": "界面整理与功能查找、运营日报趋势图精简、腾讯文档交互优先队列"
+    "note": "腾讯文档读取提速：并发3+每分钟90次窗口+同日重启去重+断货预警/库存模拟少发请求"
   }
 }
