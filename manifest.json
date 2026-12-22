@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-22T16:13:11.696Z",
+  "updated_at": "2026-12-22T16:47:45.089Z",
   "latest": {
-    "version": "26.232",
+    "version": "26.233",
     "file": "bundle.bin",
-    "size": 1735790,
-    "sha256": "613385ab6e52d0a8c3a360685cf022db93b6cedd4481bc929b9c0dd158898f14",
-    "min_exe_version": "26.232",
+    "size": 1738600,
+    "sha256": "d54f85995e7cc60b4fc890f0319dadec9c4a29b071d647be7f62f2117b2d597a",
+    "min_exe_version": "26.233",
     "requires_exe_rebuild": true,
-    "note": "恢复站内信操作按钮分色"
+    "note": "跟卖分层滚动复查"
   }
 }
