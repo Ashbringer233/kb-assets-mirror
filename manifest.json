@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-22T17:47:24.882Z",
+  "updated_at": "2026-12-23T05:31:33.619Z",
   "latest": {
-    "version": "26.234",
+    "version": "26.235",
     "file": "bundle.bin",
-    "size": 1738582,
-    "sha256": "3f4ca3209ed69885da3287af5b7111a3ca570223056c010d4d6c198eea4e1b30",
-    "min_exe_version": "26.234",
+    "size": 1741771,
+    "sha256": "4f1a1361778589c33397c941d8ba06807d461231a9752b78e7a1153258b5635d",
+    "min_exe_version": "26.235",
     "requires_exe_rebuild": true,
-    "note": "发现即改价"
+    "note": "首页日报曲线秒开"
   }
 }
