@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-23T05:31:33.619Z",
+  "updated_at": "2026-12-23T14:10:55.744Z",
   "latest": {
-    "version": "26.235",
+    "version": "26.236",
     "file": "bundle.bin",
-    "size": 1741771,
-    "sha256": "4f1a1361778589c33397c941d8ba06807d461231a9752b78e7a1153258b5635d",
-    "min_exe_version": "26.235",
+    "size": 1757951,
+    "sha256": "de1ac86d77f13dda8c6f8a1244faa9b2711ac4eb60b333e78a256309f30365e5",
+    "min_exe_version": "26.236",
     "requires_exe_rebuild": true,
-    "note": "首页日报曲线秒开"
+    "note": "单入口多平台（MediaMarkt + Conforama）"
   }
 }
