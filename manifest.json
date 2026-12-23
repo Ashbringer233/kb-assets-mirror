@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-23T14:10:55.744Z",
+  "updated_at": "2026-12-23T16:05:02.142Z",
   "latest": {
-    "version": "26.236",
+    "version": "26.237",
     "file": "bundle.bin",
-    "size": 1757951,
-    "sha256": "de1ac86d77f13dda8c6f8a1244faa9b2711ac4eb60b333e78a256309f30365e5",
-    "min_exe_version": "26.236",
+    "size": 1760141,
+    "sha256": "132e51eb1ab9afbd92e437709f02833c363a4fd85b7ddf806cd9a8d5278acf5d",
+    "min_exe_version": "26.237",
     "requires_exe_rebuild": true,
-    "note": "单入口多平台（MediaMarkt + Conforama）"
+    "note": "通知语言补法语（会话主题/附件名/界面标注/补发）"
   }
 }
