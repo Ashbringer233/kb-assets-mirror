@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-23T16:05:02.142Z",
+  "updated_at": "2026-12-24T02:29:55.297Z",
   "latest": {
-    "version": "26.237",
+    "version": "26.238",
     "file": "bundle.bin",
-    "size": 1760141,
-    "sha256": "132e51eb1ab9afbd92e437709f02833c363a4fd85b7ddf806cd9a8d5278acf5d",
-    "min_exe_version": "26.237",
+    "size": 1761454,
+    "sha256": "a665c1ec254523bef4f3c5d9c7c14cde22c2abea003f9ee5d75c4a833503e9ac",
+    "min_exe_version": "26.238",
     "requires_exe_rebuild": true,
-    "note": "通知语言补法语（会话主题/附件名/界面标注/补发）"
+    "note": "全量审计修复：Conforama 能力门控收口 / 跟卖隔离 / OF24 最低库存预警回填 / 原因字典与时区"
   }
 }
