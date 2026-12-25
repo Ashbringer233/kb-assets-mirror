@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-25T03:45:58.809Z",
+  "updated_at": "2026-12-25T05:04:20.910Z",
   "latest": {
-    "version": "26.240",
+    "version": "26.241",
     "file": "bundle.bin",
-    "size": 1765863,
-    "sha256": "f810ca9b5996b4eb443738ff54f94d6a8bd1f87e79465b4fb340d3e2c4bf8310",
-    "min_exe_version": "26.240",
+    "size": 1765847,
+    "sha256": "1d8ff548b372c8f2599c21651eb32d4d112e514095775feeb05c6fae4f24a4b4",
+    "min_exe_version": "26.241",
     "requires_exe_rebuild": true,
-    "note": "单笔退款结果区改版：操作条吸底 + 查询后自动滚到结果（选原因、点确认不用再滚轮往下划）"
+    "note": "定价计算 ERP 兜底逐仓搜预算 20s→1.5s（超时回退文档采购价并标未取到），两轮共用预算"
   }
 }
