@@ -1,14 +1,14 @@
 {
   "asset": "kb-assets",
   "channel": "stable",
-  "updated_at": "2026-12-24T08:38:08.723Z",
+  "updated_at": "2026-12-25T03:45:58.809Z",
   "latest": {
-    "version": "26.239",
+    "version": "26.240",
     "file": "bundle.bin",
-    "size": 1763546,
-    "sha256": "15a188ca07152b0ed302716e51dd15a6caf2735f88fd50962f2c36a3561959dc",
-    "min_exe_version": "26.239",
+    "size": 1765863,
+    "sha256": "f810ca9b5996b4eb443738ff54f94d6a8bd1f87e79465b4fb340d3e2c4bf8310",
+    "min_exe_version": "26.240",
     "requires_exe_rebuild": true,
-    "note": "v26.239 发布"
+    "note": "单笔退款结果区改版：操作条吸底 + 查询后自动滚到结果（选原因、点确认不用再滚轮往下划）"
   }
 }
